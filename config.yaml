@@ -2,7 +2,7 @@ tracks:
 
   release:
     key:
-    applicableGameVersion: '2026.11.03.0000.0000'
+    applicableGameVersion: '2026.11.25.0000.0000'
     runtimeVersion: 10.0.14
     hidden: false
     displayName: "Stable"
@@ -10,7 +10,7 @@ tracks:
 
   canary:
     key:
-    applicableGameVersion: '2026.10.16.0000.0000'
+    applicableGameVersion: '2026.11.25.0000.0000'
     runtimeVersion: 10.0.14
     hidden: true
     displayName: "Canary"
